@@ -12,8 +12,6 @@
     </style>
 </head>
 <body>
-    
-</body>
     <h1>Pagina Principal</h1>
     <table border="1">
         <tr>
@@ -67,4 +65,54 @@
             </tfoot>
         </tbody>
     </table>
+    <br>
+    <!--Colspan y Rowspan-->
+
+     <table border="1">
+        <caption>Colspan</caption>
+        <tr>
+            <td colspan="2">Dato1</td>
+            <!-- <td>Dato2</td> -->
+            <td>Dato3</td>
+        </tr>
+        <tr>
+            <td>Dato4</td>
+            <td colspan="2">Dato5</td>
+           <!--  <td>Dato6</td> -->
+        </tr>
+        <tr>
+            <td colspan="3">Dato7</td>
+            <!-- <td>Dato8</td>
+            <td>Dato9</td> -->
+        </tr>
+    </table>
+    <hr>
+    <table>
+        <caption>Rowspan</caption>
+        <thead>
+            <tr>
+                <th class="thcolor">Valor1</th>
+                <th class="thcolor">Valor2</th>
+                <th class="thcolor">Valor3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Dato1</td>
+                <td>Dato2</td>
+                <td rowspan="3">Dato3</td>
+            </tr>
+            <tr>
+                <!-- <td>Dato4</td> -->
+                <td rowspan="2">Dato5</td>
+                <!-- <td>Dato6</td> -->
+            </tr>
+            <tr>
+                <td>Dato7</td>
+                <!-- <td>Dato8</td> -->
+               <!--  <td>Dato9</td> -->
+            </tr>
+        </tbody>
+    </table>
+</body>
 </html>
