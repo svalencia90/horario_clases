@@ -12,8 +12,24 @@ tr{
     color:rgb(130,0,255);
     color: #f00;
     color: #fa0000; */
-    background-color: aquamarine;
+/*     background-color: aquamarine;
 }
 td{
-    color: red;
+    color: red; */
+}
+table{ 
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 60%;
+    padding: 8px;
+    text-align: center;
+}
+th,td{
+    border: 1px solid black;
+    padding: 3px;
+    background-color: greenyellow;
+}
+.thcolor{
+    background-color: aquamarine;
+    color: blue;
 }
