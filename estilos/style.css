@@ -16,6 +16,7 @@ tr{
 }
 td{
     color: red; */
+    background-color: pink;
 }
 table{ 
     border: 1px solid black;
